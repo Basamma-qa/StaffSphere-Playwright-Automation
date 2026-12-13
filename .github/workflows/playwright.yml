@@ -29,6 +29,7 @@ jobs:
       - name: Run Playwright tests
         env:
           CI: "true"
+          STAFFSPHERE_BASE_URL: ${{ secrets.STAFFSPHERE_BASE_URL }}
           STAFFSPHERE_EMAIL: ${{ secrets.STAFFSPHERE_EMAIL }}
           STAFFSPHERE_PASSWORD: ${{ secrets.STAFFSPHERE_PASSWORD }}
         run: npx playwright test
